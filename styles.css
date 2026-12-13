@@ -1,0 +1,231 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f4f5f7;
+  color: #1f242d;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.top {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.top h1 {
+  margin: 0 0 0.35rem;
+  font-size: 1.9rem;
+}
+
+.top p {
+  margin: 0 0 1rem;
+  color: #5b6370;
+  font-size: 0.98rem;
+}
+
+.jump-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.jump-btn {
+  text-decoration: none;
+  padding: 0.5rem 1.05rem;
+  border-radius: 999px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.jump-btn.secondary {
+  background: #ffffff;
+  color: #29303b;
+  border: 1px solid #d5dae2;
+}
+
+/* Phone Section Card */
+.phone-card {
+  background: #ffffff;
+  border: 1px solid #e2e5ea;
+  border-radius: 18px;
+  padding: 1.25rem;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.phone-head {
+  margin-bottom: 0.95rem;
+}
+
+.phone-head h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.45rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.year-tag {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #2563eb;
+}
+
+.phone-head p {
+  margin: 0;
+  color: #5b6370;
+  font-size: 0.95rem;
+}
+
+/* Slider */
+.slider-box {
+  margin-bottom: 1.1rem;
+}
+
+.slider-window {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #000000;
+  aspect-ratio: 16 / 10;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.slider-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.4s ease;
+}
+
+.slide {
+  flex: 0 0 100%;
+  height: 100%;
+}
+
+.slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.88);
+  color: #111;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.arrow:hover {
+  background: #ffffff;
+}
+
+.arrow.prev {
+  left: 12px;
+}
+
+.arrow.next {
+  right: 12px;
+}
+
+.slider-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.2rem 0;
+}
+
+.slide-caption {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #464e59;
+}
+
+.dots {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: #cfd5de;
+  cursor: pointer;
+}
+
+.dot.active {
+  background: #2563eb;
+}
+
+/* Specs */
+.spec-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.spec-list li {
+  background: #f8f9fb;
+  border: 1px solid #eceff3;
+  border-radius: 10px;
+  padding: 0.7rem 0.85rem;
+  font-size: 0.91rem;
+}
+
+.spec-list strong {
+  display: block;
+  font-size: 0.79rem;
+  color: #636b78;
+  margin-bottom: 0.15rem;
+}
+
+@media (max-width: 600px) {
+  .spec-list {
+    grid-template-columns: 1fr;
+  }
+
+  .arrow {
+    width: 34px;
+    height: 34px;
+    font-size: 1.25rem;
+  }
+}
